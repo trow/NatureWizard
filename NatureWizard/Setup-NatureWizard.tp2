@@ -1,0 +1,393 @@
+BACKUP ~NatureWizard/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v1.36~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~NatureWizard/tra/schinese/gamenw.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~NatureWizard/lib/fl#add_kit_ee.tpa~
+
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~NatureWizard~
+
+//宗派可用武器(clasweap.2da)
+~NatureWizard 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~NatureWizard 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 0 0 0 1 0 0 0 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+                                                                    
+//宗派属性要求(abclasrq.2da)
+~NatureWizard 0 0 0 18 18 18~
+
+//宗派属性修正(abclsmod.2da)
+~NatureWizard 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~NatureWizard 18 18 18 18 18 18~
+
+//宗派转职要求2(abdcscrq.2da)
+~NatureWizard 18 18 18 18 18 18~
+
+//宗派可选阵营(alignmnt.2da)
+~NatureWizard 1 1 1 1 1 1 1 1 1~
+
+//宗派可转职业(dualclas.2da)
+~NatureWizard 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~NatureWizard\2da\clabnw.2DA~
+
+//适用种族(k_d_h)
+~K_D_H K_D_E K_D_HE~
+
+//禁用物品及职业类型(kitlist)
+~0x00004000 11~
+
+//高等级能力2DA文件名称(ludrd)
+~nw~
+
+//TOB初始装备
+~* * * BAG29 * * * * * * * * * * * * * * * *~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = NatureWizard END
+END
+
+//被动//
+
+COPY ~NatureWizard/spells/nwb1.spl~      ~override/nwb1.spl~
+
+COPY ~NatureWizard/spells/nwb2.spl~      ~override/nwb2.spl~
+
+
+
+
+//自然巫师自发//
+
+//1环//
+
+COPY ~NatureWizard/spells/sppr#101.spl~      ~override/sppr#101.spl~
+SAY NAME1 @130101
+SAY UNIDENTIFIED_DESC @130102
+
+COPY ~NatureWizard/spells/sppr#11g.spl~      ~override/sppr#11g.spl~
+SAY NAME1 @130101
+SAY UNIDENTIFIED_DESC @130102
+
+
+COPY ~NatureWizard/spells/sppr#111.spl~      ~override/sppr#111.spl~
+SAY NAME1 @130103
+SAY UNIDENTIFIED_DESC @130104
+
+COPY ~NatureWizard/spells/sppr#112.spl~      ~override/sppr#112.spl~
+SAY NAME1 @130105
+SAY UNIDENTIFIED_DESC @130106
+
+//2环//
+
+COPY ~NatureWizard/spells/sppr#201.spl~      ~override/sppr#201.spl~
+SAY NAME1 @130201
+SAY UNIDENTIFIED_DESC @130202
+
+COPY ~NatureWizard/spells/sppr#21g.spl~      ~override/sppr#21g.spl~
+SAY NAME1 @130201
+SAY UNIDENTIFIED_DESC @130202
+
+COPY ~NatureWizard/spells/sppr#211.spl~      ~override/sppr#211.spl~
+SAY NAME1 @130203
+SAY UNIDENTIFIED_DESC @130204
+
+COPY ~NatureWizard/spells/sppr#212.spl~      ~override/sppr#212.spl~
+SAY NAME1 @130205
+SAY UNIDENTIFIED_DESC @130206
+
+//3环//
+
+COPY ~NatureWizard/spells/sppr#301.spl~      ~override/sppr#301.spl~
+SAY NAME1 @130301
+SAY UNIDENTIFIED_DESC @130302
+
+COPY ~NatureWizard/spells/sppr#31g.spl~      ~override/sppr#31g.spl~
+SAY NAME1 @130301
+SAY UNIDENTIFIED_DESC @130302
+
+COPY ~NatureWizard/spells/sppr#311.spl~      ~override/sppr#311.spl~
+SAY NAME1 @130303
+SAY UNIDENTIFIED_DESC @130304
+
+COPY ~NatureWizard/spells/sppr#312.spl~      ~override/sppr#312.spl~
+SAY NAME1 @130305
+SAY UNIDENTIFIED_DESC @130306
+
+
+//4环//
+
+COPY ~NatureWizard/spells/sppr#401.spl~      ~override/sppr#401.spl~
+SAY NAME1 @130401
+SAY UNIDENTIFIED_DESC @130402
+
+COPY ~NatureWizard/spells/sppr#41g.spl~      ~override/sppr#41g.spl~
+SAY NAME1 @130401
+SAY UNIDENTIFIED_DESC @130402
+
+
+COPY ~NatureWizard/spells/sppr#411.spl~      ~override/sppr#411.spl~
+SAY NAME1 @130403
+SAY UNIDENTIFIED_DESC @130404
+
+COPY ~NatureWizard/spells/sppr#412.spl~      ~override/sppr#412.spl~
+SAY NAME1 @130405
+SAY UNIDENTIFIED_DESC @130406
+
+
+//5环//
+
+COPY ~NatureWizard/spells/sppr#501.spl~      ~override/sppr#501.spl~
+SAY NAME1 @130501
+SAY UNIDENTIFIED_DESC @130502
+
+COPY ~NatureWizard/spells/sppr#51g.spl~      ~override/sppr#51g.spl~
+SAY NAME1 @130501
+SAY UNIDENTIFIED_DESC @130502
+
+COPY ~NatureWizard/spells/sppr#511.spl~      ~override/sppr#511.spl~
+SAY NAME1 @130503
+SAY UNIDENTIFIED_DESC @130504
+
+COPY ~NatureWizard/spells/sppr#512.spl~      ~override/sppr#512.spl~
+SAY NAME1 @130505
+SAY UNIDENTIFIED_DESC @130506
+
+COPY ~NatureWizard/spells/sppr#513.spl~      ~override/sppr#513.spl~
+SAY NAME1 @130507
+SAY UNIDENTIFIED_DESC @130508
+
+
+//6环//
+
+COPY ~NatureWizard/spells/sppr#601.spl~      ~override/sppr#601.spl~
+SAY NAME1 @130601
+SAY UNIDENTIFIED_DESC @130602
+
+COPY ~NatureWizard/spells/sppr#61g.spl~      ~override/sppr#61g.spl~
+SAY NAME1 @130601
+SAY UNIDENTIFIED_DESC @130602
+
+COPY ~NatureWizard/spells/sppr#611.spl~      ~override/sppr#611.spl~
+SAY NAME1 @130603
+SAY UNIDENTIFIED_DESC @130604
+
+COPY ~NatureWizard/spells/sppr#612.spl~      ~override/sppr#612.spl~
+SAY NAME1 @130605
+SAY UNIDENTIFIED_DESC @130606
+
+//7环//
+
+COPY ~NatureWizard/spells/sppr#701.spl~      ~override/sppr#701.spl~
+SAY NAME1 @130701
+SAY UNIDENTIFIED_DESC @130702
+
+COPY ~NatureWizard/spells/sppr#71g.spl~      ~override/sppr#71g.spl~
+SAY NAME1 @130701
+SAY UNIDENTIFIED_DESC @130702
+
+COPY ~NatureWizard/spells/sppr#711.spl~      ~override/sppr#711.spl~
+SAY NAME1 @130703
+SAY UNIDENTIFIED_DESC @130704
+
+COPY ~NatureWizard/spells/sppr#712.spl~      ~override/sppr#712.spl~
+SAY NAME1 @130705
+SAY UNIDENTIFIED_DESC @130706
+
+
+
+//变身法术//
+COPY ~NatureWizard/spells/nw01.spl~      ~override/nw01.spl~
+SAY NAME1 @131101
+SAY UNIDENTIFIED_DESC @131102
+
+COPY ~NatureWizard/spells/nw02.spl~      ~override/nw02.spl~
+SAY NAME1 @131201
+SAY UNIDENTIFIED_DESC @131202
+
+COPY ~NatureWizard/spells/nw03.spl~      ~override/nw03.spl~
+SAY NAME1 @131301
+SAY UNIDENTIFIED_DESC @131302
+
+COPY ~NatureWizard/spells/nw03a.spl~      ~override/nw03a.spl~
+COPY ~NatureWizard/spells/nw03b.spl~      ~override/nw03b.spl~
+COPY ~NatureWizard/spells/nw03c.spl~      ~override/nw03c.spl~
+
+COPY ~NatureWizard/spells/nw04.spl~      ~override/nw04.spl~
+SAY NAME1 @131401
+SAY UNIDENTIFIED_DESC @131402
+
+COPY ~NatureWizard/spells/nw05.spl~      ~override/nw05.spl~
+SAY NAME1 @131501
+SAY UNIDENTIFIED_DESC @131502
+
+COPY ~NatureWizard/spells/nw06.spl~      ~override/nw06.spl~
+SAY NAME1 @131601
+SAY UNIDENTIFIED_DESC @131602
+
+COPY ~NatureWizard/spells/nw07.spl~      ~override/nw07.spl~
+SAY NAME1 @131701
+SAY UNIDENTIFIED_DESC @131702
+
+
+
+//高阶能力//
+
+COPY ~NatureWizard/spells/nwg01.spl~      ~override/nwg01.spl~
+SAY NAME1 @132101
+SAY UNIDENTIFIED_DESC @132102
+
+COPY ~NatureWizard/spells/nwg01a.spl~      ~override/nwg01a.spl~
+SAY NAME1 @132103
+SAY UNIDENTIFIED_DESC @132104
+
+COPY ~NatureWizard/spells/nwg02.spl~      ~override/nwg02.spl~
+SAY NAME1 @132201
+SAY UNIDENTIFIED_DESC @132202
+
+COPY ~NatureWizard/spells/nwg02a.spl~      ~override/nwg02a.spl~
+SAY NAME1 @132203
+SAY UNIDENTIFIED_DESC @132204
+
+COPY ~NatureWizard/spells/nwg03.spl~      ~override/nwg03.spl~
+SAY NAME1 @132301
+SAY UNIDENTIFIED_DESC @132302
+
+COPY ~NatureWizard/spells/nwg03a.spl~      ~override/nwg03a.spl~
+SAY NAME1 @132303
+SAY UNIDENTIFIED_DESC @132304
+
+COPY ~NatureWizard/spells/nwg04.spl~      ~override/nwg04.spl~
+SAY NAME1 @132401
+SAY UNIDENTIFIED_DESC @132402
+
+COPY ~NatureWizard/spells/nwg04a.spl~      ~override/nwg04a.spl~
+SAY NAME1 @132403
+SAY UNIDENTIFIED_DESC @132404
+
+COPY ~NatureWizard/spells/nwg05.spl~      ~override/nwg05.spl~
+SAY NAME1 @132501
+SAY UNIDENTIFIED_DESC @132502
+
+COPY ~NatureWizard/spells/nwg05a.spl~      ~override/nwg05a.spl~
+SAY NAME1 @132503
+SAY UNIDENTIFIED_DESC @132504
+
+COPY ~NatureWizard/spells/nwg06.spl~      ~override/nwg06.spl~
+SAY NAME1 @132601
+SAY UNIDENTIFIED_DESC @132602
+
+COPY ~NatureWizard/spells/nwg06a.spl~      ~override/nwg06a.spl~
+SAY NAME1 @132603
+SAY UNIDENTIFIED_DESC @132604
+
+COPY ~NatureWizard/spells/nwg07.spl~      ~override/nwg07.spl~
+SAY NAME1 @132701
+SAY UNIDENTIFIED_DESC @132702
+
+COPY ~NatureWizard/spells/nwg08.spl~      ~override/nwg08.spl~
+SAY NAME1 @132801
+SAY UNIDENTIFIED_DESC @132802
+
+COPY ~NatureWizard/spells/nwg08a.spl~      ~override/nwg08a.spl~
+SAY NAME1 @132803
+SAY UNIDENTIFIED_DESC @132804
+
+COPY ~NatureWizard/spells/nwg09.spl~      ~override/nwg09.spl~
+SAY NAME1 @132901
+SAY UNIDENTIFIED_DESC @132902
+
+
+
+
+//物品写入//
+
+COPY ~NatureWizard/items/nwre.itm~       ~override/nwre.itm~
+SAY NAME2 @131101
+SAY IDENTIFIED_DESC @131102
+
+COPY ~NatureWizard/items/nwgre.itm~       ~override/nwgre.itm~
+SAY NAME2 @131101
+SAY IDENTIFIED_DESC @131102
+
+COPY ~NatureWizard/items/nw02.itm~       ~override/nw02.itm~
+SAY NAME2 @131201
+SAY IDENTIFIED_DESC @131202
+
+COPY ~NatureWizard/items/nw02a.itm~       ~override/nw02a.itm~
+SAY NAME2 @131203
+SAY IDENTIFIED_DESC @131204
+
+COPY ~NatureWizard/items/nw02g.itm~       ~override/nw02g.itm~
+SAY NAME2 @132203
+SAY IDENTIFIED_DESC @132204
+
+COPY ~NatureWizard/items/nw03.itm~       ~override/nw03.itm~
+SAY NAME2 @131301
+SAY IDENTIFIED_DESC @131302
+
+COPY ~NatureWizard/items/nw03g.itm~       ~override/nw03g.itm~
+SAY NAME2 @132303
+SAY IDENTIFIED_DESC @132304
+
+COPY ~NatureWizard/items/nw04.itm~       ~override/nw04.itm~
+SAY NAME2 @131401
+SAY IDENTIFIED_DESC @131402
+
+COPY ~NatureWizard/items/nw04g.itm~       ~override/nw04g.itm~
+SAY NAME2 @132403
+SAY IDENTIFIED_DESC @132404
+
+COPY ~NatureWizard/items/nw05.itm~       ~override/nw05.itm~
+SAY NAME2 @131501
+SAY IDENTIFIED_DESC @131502
+
+COPY ~NatureWizard/items/nw05g.itm~       ~override/nw05g.itm~
+SAY NAME2 @132503
+SAY IDENTIFIED_DESC @132504
+
+COPY ~NatureWizard/items/nw06.itm~       ~override/nw06.itm~
+SAY NAME2 @131601
+SAY IDENTIFIED_DESC @131602
+
+COPY ~NatureWizard/items/nw06g.itm~       ~override/nw06g.itm~
+SAY NAME2 @132603
+SAY IDENTIFIED_DESC @132604
+
+COPY ~NatureWizard/items/nw07.itm~       ~override/nw07.itm~
+SAY NAME2 @131701
+SAY IDENTIFIED_DESC @131702
+
+COPY ~NatureWizard/items/nw07g.itm~       ~override/nw07g.itm~
+SAY NAME2 @132803
+SAY IDENTIFIED_DESC @132804
+
+
+//杂项//
+
+COPY ~NatureWizard/eff~ ~override~
+
+COPY ~NatureWizard/2da~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
